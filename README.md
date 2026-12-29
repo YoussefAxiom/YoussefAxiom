@@ -24,6 +24,6 @@ I would rather ship three small things that actually run than ten that only look
 
 #### Find me
 
-[Codeforces](https://codeforces.com/profile/Youssef_CS) · [LinkedIn](https://linkedin.com/in/youssefaxiom)
+[Codeforces](https://codeforces.com/profile/Youssef_CS) · [LinkedIn](https://www.linkedin.com/in/youssefahmedhamdy)
 
 > *"How long are you going to wait before you demand the best for yourself?"* — Epictetus
