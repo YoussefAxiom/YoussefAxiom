@@ -2,7 +2,7 @@
 
 First-year Computer Science student in Cairo. I build small things that run, and I try to be able to explain every line of them.
 
-My work so far is a set of self-contained projects: a C++ stress tester for competitive programming, a URL shortener that is actually deployed, a spam classifier written without a machine-learning library, a secret scanner, an uptime monitor, an offline practice log, and an Arabic study planner that runs entirely in the browser. Each one has tests, a README in English and Arabic where it matters, and a CI run behind it. When something is not finished, the repository says so instead of describing a plan.
+My work so far is a set of self-contained projects: a C++ stress tester for competitive programming, a URL shortener that is actually deployed, a spam classifier written without a machine-learning library, a secret scanner, an uptime monitor, an offline practice log, and an Arabic study planner that runs entirely in the browser. Each of the seven in the table below has its own test suite and runs it in CI on every push; the other repositories in the account vary, so each one states its own status in its README and STATUS.md instead of me claiming it for all of them. When something is not finished, the repository says so instead of describing a plan.
 
 ## Fields I am working through
 
