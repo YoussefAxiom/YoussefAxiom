@@ -1,29 +1,58 @@
-### Youssef Ahmed (`@YoussefAxiom`)
+# Youssef Ahmed
 
-First-year **Computer Science** student in Cairo, building the foundations properly: C++, algorithms and problem solving, Python, and backend work I can explain line by line.
+First-year Computer Science student in Cairo. I build small things that run, and I try to be able to explain every line of them.
 
-I would rather ship three small things that actually run than ten that only look good.
+My work so far is a set of self-contained projects: a C++ stress tester for competitive programming, a URL shortener that is actually deployed, a spam classifier written without a machine-learning library, a secret scanner, an uptime monitor, and an offline practice log. Each one has tests, a README in English and Arabic where it matters, and a CI run behind it. When something is not finished, the repository says so instead of describing a plan.
 
-#### What I'm building
+## Fields I am working through
 
-| project | what it does | stack |
+I am studying five fields before choosing a track, on purpose and in public:
+
+| field | what I have built in it |
+| --- | --- |
+| **AI / Machine Learning** | a spam classifier written from scratch: tokeniser, TF-IDF, Naive Bayes, logistic regression |
+| **Back End** | a deployed REST API with API keys, rate limiting and click analytics |
+| **Cyber Security** | a secret scanner that runs before a push and emits SARIF |
+| **DevOps** | an uptime monitor with SQLite history, Prometheus metrics and state-change alerts |
+| **Mobile** | an installable offline web app that keeps a practice log on the device |
+
+## Selected projects
+
+| project | what it is | stack |
 | --- | --- | --- |
-| [**stresslab**](https://github.com/YoussefAxiom/cpp-stress-lab) | Differential stress tester: generates random cases, runs your solution against a brute force, and shrinks the failing input to the smallest case that still breaks it | C++17, CMake, GitHub Actions |
-| [**cfcoach**](https://github.com/YoussefAxiom/codeforces-coach) | Reads a Codeforces profile and turns it into a ranked practice plan, scored by the tags you avoid | Python (stdlib only) |
-| [**shortlink-api**](https://github.com/YoussefAxiom/shortlink-api) | URL shortener REST API with API-key writes, per-IP rate limiting, expiring links and click analytics | FastAPI, SQLite, Docker |
+| [**stresslab**](https://github.com/YoussefAxiom/cpp-stress-lab) | Differential stress tester: generates random cases, runs a fast solution against a brute force, and shrinks the failing input to the smallest case that still breaks it. | C++17, CMake |
+| [**shortlink-api**](https://github.com/YoussefAxiom/shortlink-api) | URL shortener API with API-key writes, rate limiting keyed on the caller, expiring links and click analytics. Running live on a free tier. | FastAPI, SQLite, Docker |
+| [**textguard**](https://github.com/YoussefAxiom/textguard) | Spam classifier built from the arithmetic up: TF-IDF, multinomial Naive Bayes and logistic regression, no ML library. Evaluated with 5-fold cross-validation on a real SMS corpus. | Python, standard library |
+| [**leakcheck**](https://github.com/YoussefAxiom/leakcheck) | Scans a working tree or the staged diff for credentials, redacts the findings, and prints SARIF for code scanning. Ten documented rules with a stated severity each. | Python, standard library |
+| [**healthwatch**](https://github.com/YoussefAxiom/healthwatch) | Probes HTTP endpoints on an interval, records every result in SQLite, exposes Prometheus metrics, and alerts once per state change instead of once per failure. | Python, SQLite, Docker |
+| [**pocket-log**](https://github.com/YoussefAxiom/pocket-log) | A practice log that runs entirely on the phone: no account, no server, no network after the first load. | JavaScript, IndexedDB, service worker |
 
-#### Toolbox
+Also worth a look: [**cfcoach**](https://github.com/YoussefAxiom/codeforces-coach) turns a Codeforces profile into a practice plan, [**selenium-qa-suite**](https://github.com/YoussefAxiom/selenium-qa-suite) is a Java/TestNG suite that runs against a real site with the run report committed, and [**cs-course-projects**](https://github.com/YoussefAxiom/cs-course-projects) holds thirteen small course projects, each with its own tests and CI.
 
-`C++17` · `Python` · `Git` · `Linux` · `SQL` · `FastAPI` · `SQLite` · `GitHub Actions`
+## Certificates and badges
 
-#### Currently
+| credential | issuer | link |
+| --- | --- | --- |
+| SQL (Basic) Certificate | HackerRank | [verify](https://www.hackerrank.com/certificates/03f67c698eb8) |
+| Python (Basic) Certificate | HackerRank | [verify](https://www.hackerrank.com/certificates/e6447a6cb055) |
+| Introduction to Generative AI - Training Badge | AWS Educate (Credly) | [verify](https://www.credly.com/badges/e74a0e43-d5b0-443f-b81b-4be46c0e4282) |
+| LFS162: Introduction to DevOps and Site Reliability Engineering | The Linux Foundation | [verify](https://www.credly.com/badges/916b9ad0-f69f-4e9d-8901-caab2377c9a1) |
+| ISTQB Foundation Level | MaharaTech (ITIDA) | [verify](https://maharatech.gov.eg/mod/customcert/verify_certificate.php?code=mOovSwqkX6) |
+| Introduction to Software Testing Concepts & Techniques | MaharaTech (ITIDA) | [verify](https://maharatech.gov.eg/mod/customcert/verify_certificate.php?code=jiIWdcwGDd) |
+| Kaggle Learn: Python | Kaggle | [verify](https://www.kaggle.com/learn/certification/youssefahmed8908/python) |
+| Kaggle Learn: Intro to Machine Learning | Kaggle | [verify](https://www.kaggle.com/learn/certification/youssefahmed8908/intro-to-machine-learning) |
+| Kaggle Learn: Intermediate Machine Learning | Kaggle | [verify](https://www.kaggle.com/learn/certification/youssefahmed8908/intermediate-machine-learning) |
 
-- Practising competitive programming for ICPC on Codeforces
-- Working through data structures and algorithms, one topic at a time
-- Learning backend fundamentals by building services, not by watching videos
+## Languages and tools
 
-#### Find me
+`C++17` · `Python` · `SQL` · `JavaScript` · `Java` · `FastAPI` · `SQLite` · `pandas` · `scikit-learn` · `Selenium` · `TestNG` · `Docker` · `Git` · `Linux` · `GitHub Actions` · `Prometheus`
 
-[Codeforces](https://codeforces.com/profile/Youssef_CS) · [LinkedIn](https://www.linkedin.com/in/youssefahmedhamdy)
+## Currently
 
-> *"How long are you going to wait before you demand the best for yourself?"* — Epictetus
+- Working through data structures and algorithms, one topic at a time, and solving on [LeetCode](https://leetcode.com/u/YoussefAxiom/) and [Codeforces](https://codeforces.com/profile/Youssef_CS)
+- Learning backend and DevOps by running services, not by reading about them
+- Keeping every course and badge I finish attached to something that runs
+
+## Find me
+
+[LinkedIn](https://www.linkedin.com/in/youssefahmedhamdy) · [Codeforces](https://codeforces.com/profile/Youssef_CS) · [LeetCode](https://leetcode.com/u/YoussefAxiom/) · [Kaggle](https://www.kaggle.com/youssefahmed8908)
