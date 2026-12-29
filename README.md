@@ -2,7 +2,7 @@
 
 First-year Computer Science student in Cairo. I build small things that run, and I try to be able to explain every line of them.
 
-My work so far is a set of self-contained projects: a C++ stress tester for competitive programming, a URL shortener that is actually deployed, a spam classifier written without a machine-learning library, a secret scanner, an uptime monitor, and an offline practice log. Each one has tests, a README in English and Arabic where it matters, and a CI run behind it. When something is not finished, the repository says so instead of describing a plan.
+My work so far is a set of self-contained projects: a C++ stress tester for competitive programming, a URL shortener that is actually deployed, a spam classifier written without a machine-learning library, a secret scanner, an uptime monitor, an offline practice log, and an Arabic study planner that runs entirely in the browser. Each one has tests, a README in English and Arabic where it matters, and a CI run behind it. When something is not finished, the repository says so instead of describing a plan.
 
 ## Fields I am working through
 
@@ -20,6 +20,7 @@ I am studying five fields before choosing a track, on purpose and in public:
 
 | project | what it is | stack |
 | --- | --- | --- |
+| [**khatty (خطّتي)**](https://github.com/YoussefAxiom/study-planner) | An Arabic study planner for Egyptian university students: courses, deadlines and a daily plan built from what is actually due. Everything is stored on the device, with no server and no account. [Live](https://youssefaxiom.github.io/study-planner/) | JavaScript, localStorage, service worker |
 | [**stresslab**](https://github.com/YoussefAxiom/cpp-stress-lab) | Differential stress tester: generates random cases, runs a fast solution against a brute force, and shrinks the failing input to the smallest case that still breaks it. | C++17, CMake |
 | [**shortlink-api**](https://github.com/YoussefAxiom/shortlink-api) | URL shortener API with API-key writes, rate limiting keyed on the caller, expiring links and click analytics. Running live on a free tier. | FastAPI, SQLite, Docker |
 | [**textguard**](https://github.com/YoussefAxiom/textguard) | Spam classifier built from the arithmetic up: TF-IDF, multinomial Naive Bayes and logistic regression, no ML library. Evaluated with 5-fold cross-validation on a real SMS corpus. | Python, standard library |
