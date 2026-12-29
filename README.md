@@ -56,4 +56,4 @@ Also worth a look: [**cfcoach**](https://github.com/YoussefAxiom/codeforces-coac
 
 ## Find me
 
-[LinkedIn](https://www.linkedin.com/in/youssefahmedhamdy) · [Codeforces](https://codeforces.com/profile/Youssef_CS) · [LeetCode](https://leetcode.com/u/YoussefAxiom/) · [Kaggle](https://www.kaggle.com/youssefahmed8908)
+[LinkedIn](https://www.linkedin.com/in/youssefahmedhamdy/) · [Codeforces](https://codeforces.com/profile/Youssef_CS) · [LeetCode](https://leetcode.com/u/YoussefAxiom/) · [Kaggle](https://www.kaggle.com/youssefahmed8908)
