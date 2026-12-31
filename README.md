@@ -2,7 +2,7 @@
 
 First-year Computer Science student in Cairo. I build small things that run, and I try to be able to explain every line of them.
 
-My work so far is a set of self-contained projects: a C++ stress tester for competitive programming, a URL shortener that is actually deployed, a spam classifier written without a machine-learning library, a secret scanner, an uptime monitor, an offline practice log, an Arabic study planner that runs entirely in the browser, a C# inventory and orders API for small shops, an MVC admin dashboard for that shop, and a support-ticket triage classifier that knows when to ask a human. Each of the ten in the table below has its own test suite and runs it in CI on every push; the other repositories in the account vary, so each one states its own status in its README and STATUS.md instead of me claiming it for all of them. When something is not finished, the repository says so instead of describing a plan.
+My work so far is a set of self-contained projects: a C++ stress tester for competitive programming, a URL shortener that is actually deployed, a spam classifier written without a machine-learning library, a secret scanner, an uptime monitor, an offline practice log, an Arabic study planner that runs entirely in the browser, a C# inventory and orders API for small shops, an MVC admin dashboard for that shop, a support-ticket triage classifier that knows when to ask a human, and a revenue forecaster that has to beat "same weekday last week". Each of the eleven in the table below has its own test suite and runs it in CI on every push; the other repositories in the account vary, so each one states its own status in its README and STATUS.md instead of me claiming it for all of them. When something is not finished, the repository says so instead of describing a plan.
 
 ## Fields I am working through
 
@@ -10,7 +10,7 @@ I am studying five fields before choosing a track, on purpose and in public:
 
 | field | what I have built in it |
 | --- | --- |
-| **AI / Machine Learning** | a spam classifier written from scratch: tokeniser, TF-IDF, Naive Bayes, logistic regression; a ticket triage classifier whose confidence threshold comes from out-of-fold data |
+| **AI / Machine Learning** | a spam classifier written from scratch: tokeniser, TF-IDF, Naive Bayes, logistic regression; a ticket triage classifier whose confidence threshold comes from out-of-fold data; a daily revenue forecaster backtested against the seasonal-naive baseline |
 | **Back End** | a deployed URL shortener API with API keys and rate limiting, an ASP.NET Core inventory and orders API with JWT auth and an order state machine, and a server-rendered MVC dashboard that reports on the shop's numbers |
 | **Cyber Security** | a secret scanner that runs before a push and emits SARIF |
 | **DevOps** | an uptime monitor with SQLite history, Prometheus metrics and state-change alerts |
@@ -27,6 +27,7 @@ I am studying five fields before choosing a track, on purpose and in public:
 | [**shopdesk-dashboard**](https://github.com/YoussefAxiom/shopdesk-dashboard) | The admin side of that shop: revenue for the last 30 days, orders today, pending payments, low stock, a 14-day chart, products and order handling. Server-rendered Razor, cookie auth with roles, 10 integration tests. | C#, ASP.NET Core MVC, EF Core, SQLite |
 | [**textguard**](https://github.com/YoussefAxiom/textguard) | Spam classifier built from the arithmetic up: TF-IDF, multinomial Naive Bayes and logistic regression, no ML library. Evaluated with 5-fold cross-validation on a real SMS corpus. | Python, standard library |
 | [**ticket-triage-api**](https://github.com/YoussefAxiom/ticket-triage-api) | Routes support tickets to the right team and sends the uncertain ones to a human: TF-IDF plus logistic regression, with the confidence threshold chosen from out-of-fold data (53% of tickets auto-routed at 94% accuracy). 18 tests, including model-quality gates. | FastAPI, scikit-learn, pytest, Docker |
+| [**sales-insight**](https://github.com/YoussefAxiom/sales-insight) | Daily revenue forecasting on a real retail dataset (541,909 invoice lines): lag and calendar features, three models, one-day-ahead backtest on an untouched 28-day window, and a self-contained report. Gradient boosting beats the naive baseline by 11% on MAE. [Live report](https://youssefaxiom.github.io/sales-insight/) | Python, pandas, scikit-learn, matplotlib |
 | [**leakcheck**](https://github.com/YoussefAxiom/leakcheck) | Scans a working tree or the staged diff for credentials, redacts the findings, and prints SARIF for code scanning. Ten documented rules with a stated severity each. | Python, standard library |
 | [**healthwatch**](https://github.com/YoussefAxiom/healthwatch) | Probes HTTP endpoints on an interval, records every result in SQLite, exposes Prometheus metrics, and alerts once per state change instead of once per failure. | Python, SQLite, Docker |
 | [**pocket-log**](https://github.com/YoussefAxiom/pocket-log) | A practice log that runs entirely on the phone: no account, no server, no network after the first load. | JavaScript, IndexedDB, service worker |
